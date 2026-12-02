@@ -1,0 +1,57 @@
+name: railnav_app
+description: RAILYNX -- live BLE coach detection, voice guidance, ticket scanning, and navigation handoff.
+publish_to: 'none'
+version: 0.2.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # BLE scanning (existing)
+  flutter_blue_plus: ^1.32.12
+  permission_handler: ^11.3.1
+
+  # Beacon HMAC verification (security/esp32_beacon_secure.ino counterpart)
+  crypto: ^3.0.3
+  
+
+  # Voice guidance
+  flutter_tts: ^4.0.2
+
+  # Haptic feedback (custom patterns/intensity -- more control than
+  # Flutter's built-in HapticFeedback API)
+  vibration: 3.2.1
+
+  # Ticket scan (camera OCR) + upload (PDF -> image -> same OCR pipeline)
+  camera: ^0.11.0+2
+  google_mlkit_text_recognition: ^0.13.1
+  image: 4.10.1
+  file_picker: ^13.1.0
+  pdfx: ^2.6.0
+
+  # Add-to-calendar
+  device_calendar: ^4.3.2
+
+  # Directions handoff + sharing
+  url_launcher: ^6.3.1
+  share_plus: ^13.0.0
+
+  # Persisting settings (voice speed, haptic intensity)
+  shared_preferences: ^2.5.6
+  sensors_plus: ^7.1.0
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/distance_model_weights.json
+
+
