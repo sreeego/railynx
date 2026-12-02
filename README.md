@@ -122,4 +122,4 @@ flutter test
 
 ## License
 
-Add a license of your choice (for example MIT) before making the repository public.
+This project is licensed under the [MIT License](LICENSE).
