@@ -1,0 +1,1 @@
+trial_id,timestamp,sample_index,device_model,beacon_id,ground_truth_distance_m,raw_rssi_dbm,filtered_rssi_dbm,variance,orientation,obstruction,environment,notes

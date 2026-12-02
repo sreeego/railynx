@@ -1,0 +1,1 @@
+trial_id,timestamp,device_model,beacon_id,train_id,actual_coach,predicted_coach,is_correct,time_to_correct_ms,confidence_score,filter_type,environment,notes

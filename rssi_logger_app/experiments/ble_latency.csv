@@ -1,0 +1,1 @@
+trial_id,timestamp,device_model,beacon_id,train_id,actual_coach,beacon_started_timestamp,scan_callback_timestamp,first_payload_timestamp,decision_timestamp,detection_latency_ms,rssi_dbm,environment,orientation,obstruction,notes

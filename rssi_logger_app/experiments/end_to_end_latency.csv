@@ -1,0 +1,1 @@
+trial_id,timestamp,workflow_type,mlkit_ocr_latency_ms,gemini_latency_ms,ticket_parsing_latency_ms,ble_scan_to_detect_ms,localization_calc_ms,tts_haptic_delay_ms,total_pipeline_latency_ms,success,fallback_used,notes

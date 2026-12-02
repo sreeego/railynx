@@ -1,0 +1,1 @@
+trial_id,timestamp,ground_truth_x_m,ground_truth_y_m,estimated_x_m,estimated_y_m,error_distance_m,num_visible_beacons,particles_count,filter_mode,environment,notes

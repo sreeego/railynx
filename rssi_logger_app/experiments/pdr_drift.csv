@@ -1,0 +1,1 @@
+trial_id,timestamp,step_count,actual_path_length_m,estimated_path_length_m,actual_endpoint_x_m,actual_endpoint_y_m,estimated_endpoint_x_m,estimated_endpoint_y_m,endpoint_drift_error_m,walking_speed_mps,notes
