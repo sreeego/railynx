@@ -1,0 +1,23 @@
+﻿# IDE / build junk
+.idea/
+*.iml
+.gradle/
+.kotlin/
+build/
+.dart_tool/
+local.properties
+
+# Backups and one-off patch scripts
+*.bak
+*.bak.*
+*.bak_*
+pubspec.yaml.bak*
+historical_backups/
+fix_railynx_ticket_scanner.ps1
+railynx_ui_overhaul.ps1
+
+# Secrets
+.env
+*.jks
+*.keystore
+key.properties
